@@ -1,0 +1,62 @@
+{
+  "id": "part4-projects/chapter-14-home-decor",
+  "title": "Chapter 14 — Home Décor Projects",
+  "description": "Blankets, pillows, dishcloths, coasters, baskets, and wall hangings for your home.",
+  "source": "@site/docs/part4-projects/chapter-14-home-decor.md",
+  "sourceDirName": "part4-projects",
+  "slug": "/part4-projects/chapter-14-home-decor",
+  "permalink": "/docs/part4-projects/chapter-14-home-decor",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/part4-projects/chapter-14-home-decor.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "projects",
+      "permalink": "/docs/tags/projects"
+    },
+    {
+      "inline": true,
+      "label": "home-decor",
+      "permalink": "/docs/tags/home-decor"
+    },
+    {
+      "inline": true,
+      "label": "blankets",
+      "permalink": "/docs/tags/blankets"
+    },
+    {
+      "inline": true,
+      "label": "pillows",
+      "permalink": "/docs/tags/pillows"
+    },
+    {
+      "inline": true,
+      "label": "dishcloths",
+      "permalink": "/docs/tags/dishcloths"
+    }
+  ],
+  "version": "current",
+  "sidebarPosition": 14,
+  "frontMatter": {
+    "sidebar_position": 14,
+    "title": "Chapter 14 — Home Décor Projects",
+    "description": "Blankets, pillows, dishcloths, coasters, baskets, and wall hangings for your home.",
+    "tags": [
+      "projects",
+      "home-decor",
+      "blankets",
+      "pillows",
+      "dishcloths"
+    ]
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "Chapter 13 — Garments Projects",
+    "permalink": "/docs/part4-projects/chapter-13-garments"
+  },
+  "next": {
+    "title": "Chapter 15 — The Future of Crafting (2027 & Beyond)",
+    "permalink": "/docs/chapter-15-future-tech"
+  }
+}

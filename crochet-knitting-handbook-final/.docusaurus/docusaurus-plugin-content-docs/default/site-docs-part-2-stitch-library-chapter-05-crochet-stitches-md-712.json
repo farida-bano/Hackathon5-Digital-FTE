@@ -1,0 +1,62 @@
+{
+  "id": "part2-stitch-library/chapter-05-crochet-stitches",
+  "title": "Chapter 5 — Crochet Stitch Library",
+  "description": "A curated library of crochet stitches from basic to advanced — textured, lacy, and geometric patterns.",
+  "source": "@site/docs/part2-stitch-library/chapter-05-crochet-stitches.md",
+  "sourceDirName": "part2-stitch-library",
+  "slug": "/part2-stitch-library/chapter-05-crochet-stitches",
+  "permalink": "/docs/part2-stitch-library/chapter-05-crochet-stitches",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/part2-stitch-library/chapter-05-crochet-stitches.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "crochet",
+      "permalink": "/docs/tags/crochet"
+    },
+    {
+      "inline": true,
+      "label": "stitch-library",
+      "permalink": "/docs/tags/stitch-library"
+    },
+    {
+      "inline": true,
+      "label": "textured",
+      "permalink": "/docs/tags/textured"
+    },
+    {
+      "inline": true,
+      "label": "lacy",
+      "permalink": "/docs/tags/lacy"
+    },
+    {
+      "inline": true,
+      "label": "geometric",
+      "permalink": "/docs/tags/geometric"
+    }
+  ],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "Chapter 5 — Crochet Stitch Library",
+    "description": "A curated library of crochet stitches from basic to advanced — textured, lacy, and geometric patterns.",
+    "tags": [
+      "crochet",
+      "stitch-library",
+      "textured",
+      "lacy",
+      "geometric"
+    ]
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "Chapter 4 — Basic Stitches: Knitting",
+    "permalink": "/docs/part1-basics/chapter-04-basic-stitches-knitting"
+  },
+  "next": {
+    "title": "Chapter 6 — Knitting Stitch Library",
+    "permalink": "/docs/part2-stitch-library/chapter-06-knitting-stitches"
+  }
+}

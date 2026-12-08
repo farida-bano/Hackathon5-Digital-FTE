@@ -1,0 +1,409 @@
+{
+  "/__docusaurus/debug-5ff": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/config-5ba": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/content-a2b": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    },
+    "__props": "__props---docusaurus-debug-content-3-c-0-be2"
+  },
+  "/__docusaurus/debug/globalData-c3c": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/metadata-156": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/registry-88c": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/routes-000": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/blog-98b": {
+    "__comp": "__comp---theme-blog-list-pagea-6-a-7ba",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "items": [],
+    "__props": "__props---blogc-15-573"
+  },
+  "/markdown-page-53a": {
+    "__comp": "__comp---theme-mdx-page-1-f-3-b90",
+    "__context": {
+      "plugin": "plugin---markdown-pagea-74-7b5"
+    },
+    "content": "content---markdown-page-4-c-6-c89"
+  },
+  "/docs-764": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---docsaba-d7c"
+    }
+  },
+  "/docs-e28": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---docs-005-788"
+  },
+  "/docs/tags-fce": {
+    "__comp": "__comp---theme-doc-tags-list-page-372-89e",
+    "__props": "__props---docs-tags-898-65c"
+  },
+  "/docs/tags/2027-8f8": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-20273-f-8-82d"
+  },
+  "/docs/tags/abbreviations-045": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-abbreviations-1-b-9-f2f"
+  },
+  "/docs/tags/accessories-c2b": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-accessoriesdec-39e"
+  },
+  "/docs/tags/ai-bd3": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-ai-8-be-858"
+  },
+  "/docs/tags/appendix-c37": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-appendixa-13-ec4"
+  },
+  "/docs/tags/basics-b08": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-basics-9-c-6-842"
+  },
+  "/docs/tags/blankets-a22": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-blankets-2-eb-ff9"
+  },
+  "/docs/tags/blocking-0a4": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-blockingaeb-3c0"
+  },
+  "/docs/tags/bobbles-61a": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-bobblesd-12-c37"
+  },
+  "/docs/tags/borders-0ec": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-borderse-8-c-96e"
+  },
+  "/docs/tags/buttonholes-6bd": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-buttonholescb-8-f98"
+  },
+  "/docs/tags/cables-db0": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-cables-217-595"
+  },
+  "/docs/tags/cardigans-d96": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-cardigans-13-f-135"
+  },
+  "/docs/tags/charts-61b": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-charts-313-de8"
+  },
+  "/docs/tags/colorwork-e21": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-colorwork-264-b6e"
+  },
+  "/docs/tags/cowls-86e": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-cowls-5-f-7-58f"
+  },
+  "/docs/tags/crochet-8f2": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-crochete-45-10b"
+  },
+  "/docs/tags/darts-dd8": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-darts-698-f57"
+  },
+  "/docs/tags/dc-803": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-dcf-2-f-9a5"
+  },
+  "/docs/tags/decreases-3c0": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-decreases-527-8f8"
+  },
+  "/docs/tags/dishcloths-d91": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-dishclothsd-83-df8"
+  },
+  "/docs/tags/fair-isle-5f5": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-fair-islea-05-8ac"
+  },
+  "/docs/tags/finishing-9f8": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-finishingb-74-4e6"
+  },
+  "/docs/tags/fixing-mistakes-76a": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-fixing-mistakesad-6-c9f"
+  },
+  "/docs/tags/future-b34": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-futuref-26-00c"
+  },
+  "/docs/tags/garments-578": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-garments-3-d-0-b0c"
+  },
+  "/docs/tags/gauge-633": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-gauge-1-e-0-b23"
+  },
+  "/docs/tags/geometric-e42": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-geometric-3-a-8-f0b"
+  },
+  "/docs/tags/hats-5db": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-hatsf-65-e03"
+  },
+  "/docs/tags/home-decor-826": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-home-decor-07-d-d9d"
+  },
+  "/docs/tags/hooks-819": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-hooks-36-d-a5a"
+  },
+  "/docs/tags/increases-bd2": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-increases-774-bce"
+  },
+  "/docs/tags/intarsia-243": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-intarsia-60-f-7ac"
+  },
+  "/docs/tags/knit-592": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-knit-499-4de"
+  },
+  "/docs/tags/knitting-cd5": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-knitting-28-f-639"
+  },
+  "/docs/tags/lacy-2a9": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-lacy-974-224"
+  },
+  "/docs/tags/needles-a69": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-needles-1-c-9-6a6"
+  },
+  "/docs/tags/patterns-cbf": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-patterns-419-001"
+  },
+  "/docs/tags/pillows-993": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-pillows-714-96b"
+  },
+  "/docs/tags/projects-bac": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-projects-082-847"
+  },
+  "/docs/tags/purl-d81": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-purlb-6-b-294"
+  },
+  "/docs/tags/ribs-1c0": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-ribsc-63-d67"
+  },
+  "/docs/tags/sc-c07": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-sc-88-d-138"
+  },
+  "/docs/tags/scarves-fe8": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-scarvesdb-2-e31"
+  },
+  "/docs/tags/seaming-952": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-seamingdf-6-d43"
+  },
+  "/docs/tags/shaping-628": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-shaping-313-357"
+  },
+  "/docs/tags/shells-c6f": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-shells-082-b18"
+  },
+  "/docs/tags/short-rows-fe7": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-short-rows-679-48b"
+  },
+  "/docs/tags/sleeves-bdb": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-sleeves-9-a-6-698"
+  },
+  "/docs/tags/slip-stitch-1b2": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-slip-stitch-04-a-4e4"
+  },
+  "/docs/tags/smart-yarns-404": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-smart-yarns-885-492"
+  },
+  "/docs/tags/stitch-library-0ad": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-stitch-library-73-a-cef"
+  },
+  "/docs/tags/stitches-915": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-stitches-077-e21"
+  },
+  "/docs/tags/stripes-de4": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-stripesaa-3-f84"
+  },
+  "/docs/tags/structure-10a": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-structureef-9-272"
+  },
+  "/docs/tags/sweaters-671": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-sweaters-55-c-8c0"
+  },
+  "/docs/tags/technology-8db": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-technology-21-b-22a"
+  },
+  "/docs/tags/tension-5f5": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-tensionef-3-9db"
+  },
+  "/docs/tags/texture-95f": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-texture-1-aa-b9f"
+  },
+  "/docs/tags/textured-08b": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-textured-0-f-9-7fc"
+  },
+  "/docs/tags/tools-669": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-tools-4-cf-fd4"
+  },
+  "/docs/tags/tr-152": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-trc-54-d8b"
+  },
+  "/docs/tags/troubleshooting-52e": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-troubleshooting-984-6e3"
+  },
+  "/docs/tags/yarn-334": {
+    "__comp": "__comp---theme-doc-tag-doc-list-pagedf-2-9f0",
+    "__props": "__props---docs-tags-yarn-5-ed-ba6"
+  },
+  "/docs-162": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/docs/chapter-15-future-tech-6d8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-15-future-techc-7-f-e07"
+  },
+  "/docs/folder-structure-895": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-folder-structure-9-ef-8de"
+  },
+  "/docs/intro-cda": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-intro-0-e-3-be1"
+  },
+  "/docs/part1-basics/chapter-01-tools-materials-65e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-part-1-basics-chapter-01-tools-materials-018-ead"
+  },
+  "/docs/part1-basics/chapter-02-reading-patterns-dba": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-part-1-basics-chapter-02-reading-patterns-08-a-e72"
+  },
+  "/docs/part1-basics/chapter-03-basic-stitches-crochet-dc3": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-part-1-basics-chapter-03-basic-stitches-crochetf-97-5e0"
+  },
+  "/docs/part1-basics/chapter-04-basic-stitches-knitting-6a1": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-part-1-basics-chapter-04-basic-stitches-knittinge-6-a-b90"
+  },
+  "/docs/part2-stitch-library/chapter-05-crochet-stitches-fa8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-part-2-stitch-library-chapter-05-crochet-stitches-712-ef4"
+  },
+  "/docs/part2-stitch-library/chapter-06-knitting-stitches-dc5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-part-2-stitch-library-chapter-06-knitting-stitches-925-eff"
+  },
+  "/docs/part2-stitch-library/chapter-07-texture-stitches-20f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-part-2-stitch-library-chapter-07-texture-stitches-2-b-3-3a2"
+  },
+  "/docs/part2-stitch-library/chapter-08-colorwork-stitches-0e3": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-part-2-stitch-library-chapter-08-colorwork-stitches-289-c56"
+  },
+  "/docs/part3-techniques/chapter-09-shaping-073": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-part-3-techniques-chapter-09-shaping-3-e-1-97e"
+  },
+  "/docs/part3-techniques/chapter-10-finishing-e5f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-part-3-techniques-chapter-10-finishing-0-a-4-d08"
+  },
+  "/docs/part3-techniques/chapter-11-troubleshooting-4ba": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-part-3-techniques-chapter-11-troubleshootingdd-5-bcd"
+  },
+  "/docs/part4-projects/chapter-12-accessories-da1": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-part-4-projects-chapter-12-accessoriesc-01-eda"
+  },
+  "/docs/part4-projects/chapter-13-garments-396": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-part-4-projects-chapter-13-garments-6-f-4-733"
+  },
+  "/docs/part4-projects/chapter-14-home-decor-d6f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-part-4-projects-chapter-14-home-decor-820-643"
+  },
+  "/-e5f": {
+    "__comp": "__comp---site-src-pages-index-tsx-1-df-d3e",
+    "__context": {
+      "plugin": "plugin---markdown-pagea-74-7b5"
+    },
+    "config": "config---5-e-9-4f3"
+  }
+}

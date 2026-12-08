@@ -1,0 +1,62 @@
+{
+  "id": "part2-stitch-library/chapter-08-colorwork-stitches",
+  "title": "Chapter 8 — Colorwork Stitches",
+  "description": "Add color to your work: stripes, fair isle, intarsia, and slip-stitch colorwork for crochet and knitting.",
+  "source": "@site/docs/part2-stitch-library/chapter-08-colorwork-stitches.md",
+  "sourceDirName": "part2-stitch-library",
+  "slug": "/part2-stitch-library/chapter-08-colorwork-stitches",
+  "permalink": "/docs/part2-stitch-library/chapter-08-colorwork-stitches",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/part2-stitch-library/chapter-08-colorwork-stitches.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "colorwork",
+      "permalink": "/docs/tags/colorwork"
+    },
+    {
+      "inline": true,
+      "label": "fair-isle",
+      "permalink": "/docs/tags/fair-isle"
+    },
+    {
+      "inline": true,
+      "label": "intarsia",
+      "permalink": "/docs/tags/intarsia"
+    },
+    {
+      "inline": true,
+      "label": "stripes",
+      "permalink": "/docs/tags/stripes"
+    },
+    {
+      "inline": true,
+      "label": "slip-stitch",
+      "permalink": "/docs/tags/slip-stitch"
+    }
+  ],
+  "version": "current",
+  "sidebarPosition": 8,
+  "frontMatter": {
+    "sidebar_position": 8,
+    "title": "Chapter 8 — Colorwork Stitches",
+    "description": "Add color to your work: stripes, fair isle, intarsia, and slip-stitch colorwork for crochet and knitting.",
+    "tags": [
+      "colorwork",
+      "fair-isle",
+      "intarsia",
+      "stripes",
+      "slip-stitch"
+    ]
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "Chapter 7 — Texture Stitches (Crochet & Knitting)",
+    "permalink": "/docs/part2-stitch-library/chapter-07-texture-stitches"
+  },
+  "next": {
+    "title": "Chapter 9 — Shaping",
+    "permalink": "/docs/part3-techniques/chapter-09-shaping"
+  }
+}

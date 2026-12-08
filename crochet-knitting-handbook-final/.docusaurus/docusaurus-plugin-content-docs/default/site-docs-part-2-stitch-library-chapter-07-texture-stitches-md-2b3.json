@@ -1,0 +1,68 @@
+{
+  "id": "part2-stitch-library/chapter-07-texture-stitches",
+  "title": "Chapter 7 — Texture Stitches (Crochet & Knitting)",
+  "description": "Explore textured stitches from both crafts — bobbles, shells, cables, and ribs that add dimension to fabric.",
+  "source": "@site/docs/part2-stitch-library/chapter-07-texture-stitches.md",
+  "sourceDirName": "part2-stitch-library",
+  "slug": "/part2-stitch-library/chapter-07-texture-stitches",
+  "permalink": "/docs/part2-stitch-library/chapter-07-texture-stitches",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/part2-stitch-library/chapter-07-texture-stitches.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "texture",
+      "permalink": "/docs/tags/texture"
+    },
+    {
+      "inline": true,
+      "label": "stitches",
+      "permalink": "/docs/tags/stitches"
+    },
+    {
+      "inline": true,
+      "label": "cables",
+      "permalink": "/docs/tags/cables"
+    },
+    {
+      "inline": true,
+      "label": "ribs",
+      "permalink": "/docs/tags/ribs"
+    },
+    {
+      "inline": true,
+      "label": "bobbles",
+      "permalink": "/docs/tags/bobbles"
+    },
+    {
+      "inline": true,
+      "label": "shells",
+      "permalink": "/docs/tags/shells"
+    }
+  ],
+  "version": "current",
+  "sidebarPosition": 7,
+  "frontMatter": {
+    "sidebar_position": 7,
+    "title": "Chapter 7 — Texture Stitches (Crochet & Knitting)",
+    "description": "Explore textured stitches from both crafts — bobbles, shells, cables, and ribs that add dimension to fabric.",
+    "tags": [
+      "texture",
+      "stitches",
+      "cables",
+      "ribs",
+      "bobbles",
+      "shells"
+    ]
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "Chapter 6 — Knitting Stitch Library",
+    "permalink": "/docs/part2-stitch-library/chapter-06-knitting-stitches"
+  },
+  "next": {
+    "title": "Chapter 8 — Colorwork Stitches",
+    "permalink": "/docs/part2-stitch-library/chapter-08-colorwork-stitches"
+  }
+}

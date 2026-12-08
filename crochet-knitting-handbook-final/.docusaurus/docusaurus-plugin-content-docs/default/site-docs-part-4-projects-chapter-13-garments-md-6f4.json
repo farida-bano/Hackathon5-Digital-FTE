@@ -1,0 +1,56 @@
+{
+  "id": "part4-projects/chapter-13-garments",
+  "title": "Chapter 13 — Garments Projects",
+  "description": "Sweaters, cardigans, tops, and skirts — from simple drop-shoulder sweaters to fitted garments.",
+  "source": "@site/docs/part4-projects/chapter-13-garments.md",
+  "sourceDirName": "part4-projects",
+  "slug": "/part4-projects/chapter-13-garments",
+  "permalink": "/docs/part4-projects/chapter-13-garments",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/part4-projects/chapter-13-garments.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "projects",
+      "permalink": "/docs/tags/projects"
+    },
+    {
+      "inline": true,
+      "label": "garments",
+      "permalink": "/docs/tags/garments"
+    },
+    {
+      "inline": true,
+      "label": "sweaters",
+      "permalink": "/docs/tags/sweaters"
+    },
+    {
+      "inline": true,
+      "label": "cardigans",
+      "permalink": "/docs/tags/cardigans"
+    }
+  ],
+  "version": "current",
+  "sidebarPosition": 13,
+  "frontMatter": {
+    "sidebar_position": 13,
+    "title": "Chapter 13 — Garments Projects",
+    "description": "Sweaters, cardigans, tops, and skirts — from simple drop-shoulder sweaters to fitted garments.",
+    "tags": [
+      "projects",
+      "garments",
+      "sweaters",
+      "cardigans"
+    ]
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "Chapter 12 — Accessories Projects",
+    "permalink": "/docs/part4-projects/chapter-12-accessories"
+  },
+  "next": {
+    "title": "Chapter 14 — Home Décor Projects",
+    "permalink": "/docs/part4-projects/chapter-14-home-decor"
+  }
+}

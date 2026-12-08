@@ -1,0 +1,62 @@
+{
+  "id": "part1-basics/chapter-01-tools-materials",
+  "title": "Chapter 1 — Tools & Materials",
+  "description": "Choose the right crochet hooks, knitting needles, yarns, and notions for your first projects.",
+  "source": "@site/docs/part1-basics/chapter-01-tools-materials.md",
+  "sourceDirName": "part1-basics",
+  "slug": "/part1-basics/chapter-01-tools-materials",
+  "permalink": "/docs/part1-basics/chapter-01-tools-materials",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/part1-basics/chapter-01-tools-materials.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "basics",
+      "permalink": "/docs/tags/basics"
+    },
+    {
+      "inline": true,
+      "label": "tools",
+      "permalink": "/docs/tags/tools"
+    },
+    {
+      "inline": true,
+      "label": "yarn",
+      "permalink": "/docs/tags/yarn"
+    },
+    {
+      "inline": true,
+      "label": "needles",
+      "permalink": "/docs/tags/needles"
+    },
+    {
+      "inline": true,
+      "label": "hooks",
+      "permalink": "/docs/tags/hooks"
+    }
+  ],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Chapter 1 — Tools & Materials",
+    "description": "Choose the right crochet hooks, knitting needles, yarns, and notions for your first projects.",
+    "tags": [
+      "basics",
+      "tools",
+      "yarn",
+      "needles",
+      "hooks"
+    ]
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "Welcome",
+    "permalink": "/docs/intro"
+  },
+  "next": {
+    "title": "Chapter 2 — Reading Patterns",
+    "permalink": "/docs/part1-basics/chapter-02-reading-patterns"
+  }
+}

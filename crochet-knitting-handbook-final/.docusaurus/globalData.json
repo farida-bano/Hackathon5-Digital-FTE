@@ -1,0 +1,113 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "chapter-15-future-tech",
+              "path": "/docs/chapter-15-future-tech",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "folder-structure",
+              "path": "/docs/folder-structure",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/docs/intro",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "part1-basics/chapter-01-tools-materials",
+              "path": "/docs/part1-basics/chapter-01-tools-materials",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "part1-basics/chapter-02-reading-patterns",
+              "path": "/docs/part1-basics/chapter-02-reading-patterns",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "part1-basics/chapter-03-basic-stitches-crochet",
+              "path": "/docs/part1-basics/chapter-03-basic-stitches-crochet",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "part1-basics/chapter-04-basic-stitches-knitting",
+              "path": "/docs/part1-basics/chapter-04-basic-stitches-knitting",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "part2-stitch-library/chapter-05-crochet-stitches",
+              "path": "/docs/part2-stitch-library/chapter-05-crochet-stitches",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "part2-stitch-library/chapter-06-knitting-stitches",
+              "path": "/docs/part2-stitch-library/chapter-06-knitting-stitches",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "part2-stitch-library/chapter-07-texture-stitches",
+              "path": "/docs/part2-stitch-library/chapter-07-texture-stitches",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "part2-stitch-library/chapter-08-colorwork-stitches",
+              "path": "/docs/part2-stitch-library/chapter-08-colorwork-stitches",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "part3-techniques/chapter-09-shaping",
+              "path": "/docs/part3-techniques/chapter-09-shaping",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "part3-techniques/chapter-10-finishing",
+              "path": "/docs/part3-techniques/chapter-10-finishing",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "part3-techniques/chapter-11-troubleshooting",
+              "path": "/docs/part3-techniques/chapter-11-troubleshooting",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "part4-projects/chapter-12-accessories",
+              "path": "/docs/part4-projects/chapter-12-accessories",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "part4-projects/chapter-13-garments",
+              "path": "/docs/part4-projects/chapter-13-garments",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "part4-projects/chapter-14-home-decor",
+              "path": "/docs/part4-projects/chapter-14-home-decor",
+              "sidebar": "bookSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "bookSidebar": {
+              "link": {
+                "path": "/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

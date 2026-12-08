@@ -1,0 +1,62 @@
+{
+  "id": "part1-basics/chapter-04-basic-stitches-knitting",
+  "title": "Chapter 4 — Basic Stitches: Knitting",
+  "description": "Learn the foundational knitting stitches: knit, purl, cast on, cast off, and simple increases/decreases.",
+  "source": "@site/docs/part1-basics/chapter-04-basic-stitches-knitting.md",
+  "sourceDirName": "part1-basics",
+  "slug": "/part1-basics/chapter-04-basic-stitches-knitting",
+  "permalink": "/docs/part1-basics/chapter-04-basic-stitches-knitting",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/part1-basics/chapter-04-basic-stitches-knitting.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "basics",
+      "permalink": "/docs/tags/basics"
+    },
+    {
+      "inline": true,
+      "label": "knitting",
+      "permalink": "/docs/tags/knitting"
+    },
+    {
+      "inline": true,
+      "label": "stitches",
+      "permalink": "/docs/tags/stitches"
+    },
+    {
+      "inline": true,
+      "label": "knit",
+      "permalink": "/docs/tags/knit"
+    },
+    {
+      "inline": true,
+      "label": "purl",
+      "permalink": "/docs/tags/purl"
+    }
+  ],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Chapter 4 — Basic Stitches: Knitting",
+    "description": "Learn the foundational knitting stitches: knit, purl, cast on, cast off, and simple increases/decreases.",
+    "tags": [
+      "basics",
+      "knitting",
+      "stitches",
+      "knit",
+      "purl"
+    ]
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "Chapter 3 — Basic Stitches: Crochet",
+    "permalink": "/docs/part1-basics/chapter-03-basic-stitches-crochet"
+  },
+  "next": {
+    "title": "Chapter 5 — Crochet Stitch Library",
+    "permalink": "/docs/part2-stitch-library/chapter-05-crochet-stitches"
+  }
+}

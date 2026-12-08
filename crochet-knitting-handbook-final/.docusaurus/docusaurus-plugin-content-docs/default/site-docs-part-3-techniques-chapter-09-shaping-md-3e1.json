@@ -1,0 +1,68 @@
+{
+  "id": "part3-techniques/chapter-09-shaping",
+  "title": "Chapter 9 — Shaping",
+  "description": "Learn shaping techniques: increases, decreases, short rows, darts, and sleeves for crochet and knitting.",
+  "source": "@site/docs/part3-techniques/chapter-09-shaping.md",
+  "sourceDirName": "part3-techniques",
+  "slug": "/part3-techniques/chapter-09-shaping",
+  "permalink": "/docs/part3-techniques/chapter-09-shaping",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/part3-techniques/chapter-09-shaping.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "shaping",
+      "permalink": "/docs/tags/shaping"
+    },
+    {
+      "inline": true,
+      "label": "increases",
+      "permalink": "/docs/tags/increases"
+    },
+    {
+      "inline": true,
+      "label": "decreases",
+      "permalink": "/docs/tags/decreases"
+    },
+    {
+      "inline": true,
+      "label": "short-rows",
+      "permalink": "/docs/tags/short-rows"
+    },
+    {
+      "inline": true,
+      "label": "darts",
+      "permalink": "/docs/tags/darts"
+    },
+    {
+      "inline": true,
+      "label": "sleeves",
+      "permalink": "/docs/tags/sleeves"
+    }
+  ],
+  "version": "current",
+  "sidebarPosition": 9,
+  "frontMatter": {
+    "sidebar_position": 9,
+    "title": "Chapter 9 — Shaping",
+    "description": "Learn shaping techniques: increases, decreases, short rows, darts, and sleeves for crochet and knitting.",
+    "tags": [
+      "shaping",
+      "increases",
+      "decreases",
+      "short-rows",
+      "darts",
+      "sleeves"
+    ]
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "Chapter 8 — Colorwork Stitches",
+    "permalink": "/docs/part2-stitch-library/chapter-08-colorwork-stitches"
+  },
+  "next": {
+    "title": "Chapter 10 — Finishing",
+    "permalink": "/docs/part3-techniques/chapter-10-finishing"
+  }
+}

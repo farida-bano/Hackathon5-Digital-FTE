@@ -1,0 +1,62 @@
+{
+  "id": "part4-projects/chapter-12-accessories",
+  "title": "Chapter 12 — Accessories Projects",
+  "description": "Beginner-friendly accessories: scarves, hats, mittens, cowls, headbands.",
+  "source": "@site/docs/part4-projects/chapter-12-accessories.md",
+  "sourceDirName": "part4-projects",
+  "slug": "/part4-projects/chapter-12-accessories",
+  "permalink": "/docs/part4-projects/chapter-12-accessories",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/part4-projects/chapter-12-accessories.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "projects",
+      "permalink": "/docs/tags/projects"
+    },
+    {
+      "inline": true,
+      "label": "accessories",
+      "permalink": "/docs/tags/accessories"
+    },
+    {
+      "inline": true,
+      "label": "scarves",
+      "permalink": "/docs/tags/scarves"
+    },
+    {
+      "inline": true,
+      "label": "hats",
+      "permalink": "/docs/tags/hats"
+    },
+    {
+      "inline": true,
+      "label": "cowls",
+      "permalink": "/docs/tags/cowls"
+    }
+  ],
+  "version": "current",
+  "sidebarPosition": 12,
+  "frontMatter": {
+    "sidebar_position": 12,
+    "title": "Chapter 12 — Accessories Projects",
+    "description": "Beginner-friendly accessories: scarves, hats, mittens, cowls, headbands.",
+    "tags": [
+      "projects",
+      "accessories",
+      "scarves",
+      "hats",
+      "cowls"
+    ]
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "Chapter 11 — Troubleshooting",
+    "permalink": "/docs/part3-techniques/chapter-11-troubleshooting"
+  },
+  "next": {
+    "title": "Chapter 13 — Garments Projects",
+    "permalink": "/docs/part4-projects/chapter-13-garments"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "part3-techniques/chapter-10-finishing",
+  "title": "Chapter 10 — Finishing",
+  "description": "Finishing techniques: blocking, seaming, weaving ends, buttonholes, and borders.",
+  "source": "@site/docs/part3-techniques/chapter-10-finishing.md",
+  "sourceDirName": "part3-techniques",
+  "slug": "/part3-techniques/chapter-10-finishing",
+  "permalink": "/docs/part3-techniques/chapter-10-finishing",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/part3-techniques/chapter-10-finishing.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "finishing",
+      "permalink": "/docs/tags/finishing"
+    },
+    {
+      "inline": true,
+      "label": "blocking",
+      "permalink": "/docs/tags/blocking"
+    },
+    {
+      "inline": true,
+      "label": "seaming",
+      "permalink": "/docs/tags/seaming"
+    },
+    {
+      "inline": true,
+      "label": "buttonholes",
+      "permalink": "/docs/tags/buttonholes"
+    },
+    {
+      "inline": true,
+      "label": "borders",
+      "permalink": "/docs/tags/borders"
+    }
+  ],
+  "version": "current",
+  "sidebarPosition": 10,
+  "frontMatter": {
+    "sidebar_position": 10,
+    "title": "Chapter 10 — Finishing",
+    "description": "Finishing techniques: blocking, seaming, weaving ends, buttonholes, and borders.",
+    "tags": [
+      "finishing",
+      "blocking",
+      "seaming",
+      "buttonholes",
+      "borders"
+    ]
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "Chapter 9 — Shaping",
+    "permalink": "/docs/part3-techniques/chapter-09-shaping"
+  },
+  "next": {
+    "title": "Chapter 11 — Troubleshooting",
+    "permalink": "/docs/part3-techniques/chapter-11-troubleshooting"
+  }
+}

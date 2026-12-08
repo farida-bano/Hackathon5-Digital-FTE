@@ -1,0 +1,62 @@
+{
+  "id": "chapter-15-future-tech",
+  "title": "Chapter 15 — The Future of Crafting (2027 & Beyond)",
+  "description": "Exploring AI-assisted design, smart yarns, and the next generation of crochet and knitting technology.",
+  "source": "@site/docs/chapter-15-future-tech.md",
+  "sourceDirName": ".",
+  "slug": "/chapter-15-future-tech",
+  "permalink": "/docs/chapter-15-future-tech",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/chapter-15-future-tech.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "future",
+      "permalink": "/docs/tags/future"
+    },
+    {
+      "inline": true,
+      "label": "technology",
+      "permalink": "/docs/tags/technology"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/docs/tags/ai"
+    },
+    {
+      "inline": true,
+      "label": "smart-yarns",
+      "permalink": "/docs/tags/smart-yarns"
+    },
+    {
+      "inline": true,
+      "label": "2027",
+      "permalink": "/docs/tags/2027"
+    }
+  ],
+  "version": "current",
+  "sidebarPosition": 15,
+  "frontMatter": {
+    "sidebar_position": 15,
+    "title": "Chapter 15 — The Future of Crafting (2027 & Beyond)",
+    "description": "Exploring AI-assisted design, smart yarns, and the next generation of crochet and knitting technology.",
+    "tags": [
+      "future",
+      "technology",
+      "ai",
+      "smart-yarns",
+      "2027"
+    ]
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "Chapter 14 — Home Décor Projects",
+    "permalink": "/docs/part4-projects/chapter-14-home-decor"
+  },
+  "next": {
+    "title": "Folder Structure",
+    "permalink": "/docs/folder-structure"
+  }
+}

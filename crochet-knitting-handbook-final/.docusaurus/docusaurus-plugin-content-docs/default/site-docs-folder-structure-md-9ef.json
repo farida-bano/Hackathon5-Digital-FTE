@@ -1,0 +1,40 @@
+{
+  "id": "folder-structure",
+  "title": "Folder Structure",
+  "description": "How this book project is organized — docs, components, static assets.",
+  "source": "@site/docs/folder-structure.md",
+  "sourceDirName": ".",
+  "slug": "/folder-structure",
+  "permalink": "/docs/folder-structure",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/folder-structure.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "appendix",
+      "permalink": "/docs/tags/appendix"
+    },
+    {
+      "inline": true,
+      "label": "structure",
+      "permalink": "/docs/tags/structure"
+    }
+  ],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Folder Structure",
+    "description": "How this book project is organized — docs, components, static assets.",
+    "tags": [
+      "appendix",
+      "structure"
+    ]
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "Chapter 15 — The Future of Crafting (2027 & Beyond)",
+    "permalink": "/docs/chapter-15-future-tech"
+  }
+}
